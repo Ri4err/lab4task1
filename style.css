@@ -1,0 +1,75 @@
+
+h1
+{
+    color:red;
+}
+
+.nav-list li:nth-child(1) a
+{
+    color:green;
+}
+
+.nav-list li:nth-child(2) a
+{
+    color:blue;
+}
+
+.nav-list li:nth-child(3) a
+{
+     color:yellow;
+}
+   
+#first-post
+{
+    color:orange;
+}
+
+.post
+{
+    color:purple;
+}
+
+h3 + p
+{
+    color:maroon
+}
+
+[placeholder="Белый"]
+{
+    color:white
+}
+
+[type="Submit"]
+{
+    background-color:black;
+}
+
+.color-list li:nth-child(1)
+{
+    color:grey;
+}
+
+.color-list li:nth-child(2)
+{
+    color:brown;
+}
+
+.color-list li:nth-child(3)
+{
+    color:black;
+}
+
+.widget h3
+{
+    color:pink;
+}
+
+.important-widget h3
+{
+    color: maroon;
+}
+
+*
+{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
